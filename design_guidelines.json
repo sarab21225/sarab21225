@@ -1,0 +1,122 @@
+{
+  "theme": "light",
+  "theme_strategy": "The 'Old Money Tech' & 'Premium Consultancy' fusion. A trust-focused, high-end light theme built around the primary brand color #0A4D9C. The aesthetic relies on optical clarity, crisp geometry, and editorial typography rather than soft, playful neumorphism. We use a crisp white background with deep navy text to convey absolute authority and competence in immigration and legal matters.",
+  "colors": {
+    "background": "#FCFCFD",
+    "surface": "#FFFFFF",
+    "surface_glass": "rgba(255, 255, 255, 0.85)",
+    "primary": "#0A4D9C",
+    "primary_hover": "#083D7A",
+    "primary_light": "#EBF2FA",
+    "text_main": "#051A33",
+    "text_muted": "#475569",
+    "border": "#E2E8F0",
+    "accent_gold": "#D4AF37",
+    "footer_bg": "#031224",
+    "footer_text": "#F8FAFC"
+  },
+  "typography": {
+    "strategy": "Classic Serif Head + Sterile Mono/Geometric Body. This combination bridges the gap between traditional legal trust and modern digital efficiency.",
+    "fonts": {
+      "heading": "Playfair Display, serif",
+      "body": "Manrope, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "hierarchy": {
+      "h1": "text-5xl sm:text-6xl lg:text-[5rem] font-medium tracking-tight leading-[1.1]",
+      "h2": "text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight leading-tight",
+      "h3": "text-2xl sm:text-3xl font-medium",
+      "h4": "text-xl font-semibold font-sans",
+      "body": "text-base sm:text-lg leading-relaxed font-sans text-slate-600",
+      "overline": "text-xs font-bold tracking-[0.2em] uppercase font-sans text-primary"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "card_default": "shadow-[0_2px_10px_rgba(5,26,51,0.02)]",
+      "card_hover": "shadow-[0_20px_40px_rgba(10,77,156,0.08)]",
+      "glass": "shadow-[0_4px_30px_rgba(0,0,0,0.05)]"
+    },
+    "borders": {
+      "subtle": "1px solid #E2E8F0",
+      "focus": "2px solid #0A4D9C"
+    },
+    "radii": {
+      "button": "rounded-full",
+      "card": "rounded-2xl",
+      "chip": "rounded-lg"
+    },
+    "textures": "Subtle grain overlay (opacity 2%) on the hero section to remove digital flatness and add a premium paper-like editorial feel."
+  },
+  "grids_and_layouts": {
+    "spacing_system": "Generous spacing. Use py-24 or py-32 for section padding. Container should use max-w-7xl with px-6 md:px-12.",
+    "bento_grid": "For 'Why Choose Us' and 'Featured Services', utilize an asymmetrical CSS Grid (md:grid-cols-12). Example: 1 large span-8 item, 1 tall span-4 item. Never symmetrical 3-column generic grids if possible. Tension creates interest.",
+    "alignment": "Optical alignment over geometric. Left-align text content for high readability. Center-align only for massive impact statements or specific hero variants."
+  },
+  "components": {
+    "hero": "Kinetic typographic hero. Large 'Playfair Display' text with a masked, line-by-line reveal on load. A spotlight or clipped frame image next to or behind the text. Max overlay opacity: bg-white/20.",
+    "buttons": "Pill-shaped (rounded-full). Primary: bg-[#0A4D9C] text-white hover:bg-[#083D7A] transition-colors. Secondary: bg-transparent border-2 border-[#0A4D9C] text-[#0A4D9C]. All buttons must have an explicit focus state (ring-2 ring-offset-2 ring-[#0A4D9C]).",
+    "navigation": "'Crystal Glass' variant. sticky top-0 z-50. bg-white/80 backdrop-blur-xl border-b border-slate-200. Text is dark navy.",
+    "cards": "Services cards must be crisp and clear. Flat white background, 1px subtle border, rounded-2xl. On hover: -translate-y-1, border-[#0A4D9C]/30, and elevate shadow. Include an arrow icon that translates X on hover.",
+    "accordion": "For FAQs. Use Shadcn accordion, but customize to remove the generic underline. Add a subtle gray background to the active state or keep it clean with a left-border highlight in primary blue.",
+    "footer": "Massive contrast shift. Dark navy background (#031224) with white/slate-300 text. Large brand typography at the bottom.",
+    "marquee": "The 'Editorial Ribbon'. Slow-moving, serif text. text-4xl or text-5xl, outlining key services (e.g., • Schengen Visas • Study Abroad • Corporate Immigration •). Low contrast text to act as texture."
+  },
+  "motion_and_interactions": {
+    "libraries": ["framer-motion", "lenis"],
+    "hero_reveal": "Staggered line-by-line text mask reveal using framer-motion (y: 100% to 0% with overflow-hidden wrapper).",
+    "scroll_smooth": "Lenis is MANDATORY for smooth momentum scrolling. It gives the site a premium 'weight'.",
+    "micro_interactions": "Hover states on cards should scale the internal image slightly (scale 1.05) while keeping the container hidden overflow. Buttons should have a slight scale down on tap (scale 0.98).",
+    "parallax": "Subtle parallax on hero background images or section transition images to create depth."
+  },
+  "accessibility": {
+    "contrast": "Ensure text against #FCFCFD or #FFFFFF meets WCAG AA (Text is #051A33 and #475569, which passes easily). Primary button (#0A4D9C) with white text has a ratio of >7:1.",
+    "focus": "All interactive elements must have visible focus rings. focus-visible:ring-2 focus-visible:ring-[#0A4D9C] focus-visible:outline-none.",
+    "motion_preference": "Respect prefers-reduced-motion media query to disable heavy framer-motion animations.",
+    "data_testid": "All interactive and key informational elements MUST include a `data-testid` attribute (e.g., data-testid='book-consultation-btn')."
+  },
+  "images": {
+    "guidelines": "Use real photography, deliberately treated (spotlight, clipped frames with rounded corners). No watermarks. High-end, authentic feel.",
+    "urls": {
+      "hero_passport": {
+        "url": "https://images.unsplash.com/photo-1741795858346-8dd215eb60d6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHw0fHxwcmVtaXVtJTIwdHJhdmVsJTIwcGFzc3BvcnQlMjBnbG9iYWx8ZW58MHx8fHwxNzg1NjE2MjQ2fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Checking a passport and boarding pass. Premium global travel context.",
+        "category": "hero_or_services"
+      },
+      "founder_mrsingh": {
+        "url": "https://images.unsplash.com/photo-1618886614638-80e3c103d31a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBpbmRpYW4lMjBtYW4lMjBzdWl0fGVufDB8fHx8MTc4NTYxNjI0Nnww&ixlib=rb-4.1.0&q=85",
+        "description": "Professional confident man in suit walking. Represents the founder Mr Singh.",
+        "category": "about_founder"
+      },
+      "destination_europe": {
+        "url": "https://images.unsplash.com/photo-1546610072-90a8cdd6aa4d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwyfHxldXJvcGUlMjB0cmF2ZWwlMjBsaWZlc3R5bGV8ZW58MHx8fHwxNzg1NjE2MjQ2fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Amsterdam houses near water. Represents European destinations and lifestyle.",
+        "category": "destination_showcase"
+      },
+      "consultation_booking": {
+        "url": "https://images.unsplash.com/photo-1611677806845-363fccca2c51?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwyfHxwcmVtaXVtJTIwYnVzaW5lc3MlMjBjb25zdWx0YXRpb24lMjBkZXNrfGVufDB8fHx8MTc4NTYxNjI1OHww&ixlib=rb-4.1.0&q=85",
+        "description": "Premium minimal desk with macbook. Represents consultation and online booking.",
+        "category": "booking_section"
+      }
+    }
+  },
+  "instructions_to_main_agent": [
+    "Strictly follow the color palette. Do not use generic tailwind blues for primary actions; use the specified #0A4D9C.",
+    "Do NOT use HTML native selects, inputs, or dates. Use Shadcn UI for forms, inputs, and the booking calendar.",
+    "Implement Lenis for smooth scrolling in the main layout wrapper.",
+    "Implement Framer Motion for the line-by-line text reveal in the Hero section.",
+    "Use Phosphor icons (@phosphor-icons/react) for a premium, duotone aesthetic.",
+    "Do not add universal transitions like `transition: all`. Target specific properties.",
+    "Include legal disclaimers visibly in the footer as requested (NOT government affiliated)."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) for sticky headers.",
+    "You MUST NOT center align the app container, i.e. do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects.",
+    "NEVER use placeholder URLs. Use the provided Unsplash URLs.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "All interactive elements MUST include a data-testid attribute.",
+    "Use sonner for toast notifications."
+  ]
+}
