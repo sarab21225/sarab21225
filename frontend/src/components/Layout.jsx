@@ -6,7 +6,7 @@ import { site } from "@/data/content";
 
 export default function Layout() {
   return (
-    <div className="min-h-screen flex flex-col bg-[#FCFCFD]">
+    <div className="min-h-screen flex flex-col bg-[#EAF1FA]">
       <Navbar />
       <main className="flex-1">
         <Outlet />
